@@ -4,11 +4,11 @@ I have a question about the role of randomness in artistic programming in this c
 
 ![未命名作品 5](https://github.com/user-attachments/assets/1d75bf34-d144-476d-ad92-ea7b414e2eb9)
 
-My understanding of this Project is the exemplary rube goldberg style, through a complex process to achieve a simple function. In that way, I wanted to use randomness to generate a tool to decide who's cooking tonight.My understanding of this Project is the exemplary rube goldberg style, through a complex process to achieve a simple function. So, I wanted to use randomness to generate a tool to decide who's cooking tonight.The process is divided into the following steps:
-1/ Toaster pops out the toasted bread, the bread hits one end of the seesaw above, and the other section tilts downward, causing the small ball on the seesaw to fall;
-2/ The ball lands on the slide below and goes down with it;
-3/ The ball hits the next wheel after sliding down the slide;
-4/ The wheel starts to roll after being hit and hits the windmill next to it;
-5/ After the windmill is hit, it starts to turn and hits the ball next to it;
-6/ Ball drop;
-7/ The ball falls into the maze below and rolls out through a random exit to determine who cooks.
+My understanding of this Project is the exemplary rube goldberg style, through a complex process to achieve a simple function. In that way, I wanted to use randomness to generate a tool to decide who's cooking tonight.My understanding of this Project is the exemplary rube goldberg style, through a complex process to achieve a simple function. So, I wanted to use randomness to generate a tool to decide who's cooking tonight.The process is divided into the following steps:  
+1/ Toaster pops out the toasted bread, the bread hits one end of the seesaw above, and the other section tilts downward, causing the small ball on the seesaw to fall;  
+2/ The ball lands on the slide below and goes down with it;  
+3/ The ball hits the next wheel after sliding down the slide;  
+4/ The wheel starts to roll after being hit and hits the windmill next to it;  
+5/ After the windmill is hit, it starts to turn and hits the ball next to it;  
+6/ Ball drop;  
+7/ The ball falls into the maze below and rolls out through a random exit to determine who cooks.  
